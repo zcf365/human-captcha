@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN" data-page="play">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0c0e" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%23090e16%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2736%27 text-anchor=%27middle%27 fill=%27%23e9ff32%27%3E%C2%A6%3C/text%3E%3C/svg%3E" />
+  <title>人类验证码 · 玩家终端</title>
+  <link rel="stylesheet" href="/shared/tokens.css" />
+  <link rel="stylesheet" href="/play/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Sticky HUD (shown while in room) -->
+    <header id="hud" class="hud" hidden aria-live="polite">
+      <div class="hud-inner">
+        <div class="hud-top">
+          <div class="hud-identity">
+            <span id="hud-dot" class="hud-dot" aria-hidden="true"></span>
+            <h1 id="hud-headline" class="hud-headline">等待开局</h1>
+          </div>
+          <span id="hud-code" class="hud-code" aria-label="房间码">#000000</span>
+        </div>
+        <div class="hud-sub">
+          <span id="hud-phase" class="hud-phase-pill">等候入座</span>
+          <span id="hud-mode" class="hud-mode-tag">预设对手演示</span>
+        </div>
+      </div>
+      <div class="hud-progress-track" id="hud-progress-track" hidden aria-hidden="true">
+        <div class="hud-progress-bar" id="hud-progress-bar"></div>
+      </div>
+    </header>
+
+    <!-- Network Reconnect Strip -->
+    <div id="net-banner" class="banner banner-network" role="status" aria-live="polite" hidden>
+      <span class="banner-pulse" aria-hidden="true"></span>
+      <span id="net-banner-text" class="banner-text">网络连接异常，正在自动重连…</span>
+    </div>
+
+    <!-- Urgent Last-5-Seconds Strip -->
+    <div id="urgent-banner" class="banner banner-urgent" role="alert" aria-live="assertive" hidden>
+      <span id="urgent-banner-text" class="banner-text">最后 5 秒，请尽快提交！</span>
+    </div>
+
+    <!-- Transient Feedback Toast -->
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden>
+      <span id="toast-text" class="toast-text"></span>
+    </div>
+
+    <!-- Main Scrollable Game Stage -->
+    <main id="stage" class="stage" tabindex="-1"></main>
+
+    <!-- Fixed Bottom Thumb Action Dock -->
+    <footer id="action-dock" class="action-dock" hidden>
+      <div id="action-dock-inner" class="action-dock-inner"></div>
+    </footer>
+  </div>
+
+  <noscript>
+    <div style="padding:24px;color:#f3efe7;text-align:center;">
+      请启用浏览器 JavaScript 以参与《人类验证码》。
+    </div>
+  </noscript>
+  <script type="module" src="/play/app.js"></script>
+</body>
+</html>

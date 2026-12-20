@@ -1,0 +1,25 @@
+{
+  "name": "human-captcha",
+  "version": "1.0.0",
+  "description": "人类验证码 Human CAPTCHA — AI 多人社交推理派对游戏",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "test": "node scripts/run-tests.mjs",
+    "test:game": "node scripts/run-tests.mjs tests/game",
+    "test:opponents": "node scripts/run-tests.mjs tests/opponents",
+    "test:player": "node scripts/run-tests.mjs tests/player",
+    "test:e2e": "node scripts/run-tests.mjs tests/e2e",
+    "test:v2": "node scripts/run-tests.mjs tests/v2-upgrade.test.mjs",
+    "test:v61": "node scripts/run-tests.mjs tests/v61-regression.test.mjs",
+    "fixture": "node tests/fixtures/fixture-server.mjs"
+  },
+  "dependencies": {
+    "@tencent-ai/workbuddy-cloud-sdk": "^0.1.4-dev.7a7e653.202612091055",
+    "qrcode": "1.5.4"
+  }
+}

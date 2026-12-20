@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN" data-page="duo">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%23090e16%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2736%27 text-anchor=%27middle%27 fill=%27%2334d399%27%3E%E2%9A%A1%3C/text%3E%3C/svg%3E" />
+  <title>双人 AI 游戏厅 · 人类验证码 Human CAPTCHA</title>
+  <link rel="stylesheet" href="/shared/tokens.css" />
+  <link rel="stylesheet" href="/duo/styles.css" />
+</head>
+<body>
+  <div id="duo-app" class="duo-shell">
+    <header class="duo-topbar">
+      <button id="duoNavBackBtn" class="duo-nav-btn" type="button">← 首页</button>
+      <div id="duoTopTitle" class="duo-top-title">双人同屏</div>
+      <span id="duoAiBadge" class="duo-ai-dot-pill">检测中</span>
+    </header>
+
+    <main id="duoStage" class="duo-stage" aria-live="polite"></main>
+  </div>
+
+  <script type="module" src="/duo/app.js"></script>
+</body>
+</html>

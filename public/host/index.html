@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN" data-page="host">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%23090e16%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2736%27 text-anchor=%27middle%27 fill=%27%23e9ff32%27%3E%C2%A6%3C/text%3E%3C/svg%3E" />
+  <title>主持人大屏 · 人类验证码 Human CAPTCHA</title>
+  <link rel="stylesheet" href="/shared/tokens.css" />
+  <link rel="stylesheet" href="/host/styles.css" />
+</head>
+<body>
+  <div id="app" class="host-shell">
+    <!-- Top Verification Bar -->
+    <header class="topbar" aria-label="对局顶部状态栏">
+      <div class="brand-block">
+        <a id="hostBackHome" class="btn btn-ghost btn-sm host-back-home" href="/" data-action="back-home">← 首页</a>
+        <div class="captcha-emblem" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" fill="none">
+            <rect x="2" y="2" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+            <rect x="10.5" y="2" width="7" height="7" rx="1.5" fill="var(--accent-select)" />
+            <rect x="19" y="2" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+            <rect x="2" y="10.5" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+            <rect x="10.5" y="10.5" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+            <rect x="19" y="10.5" width="7" height="7" rx="1.5" fill="var(--accent-ai)" />
+            <rect x="2" y="19" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+            <rect x="10.5" y="19" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+            <rect x="19" y="19" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.8" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-title-row">
+            <h1 id="heroTitle" class="hero-title">人类验证码</h1>
+            <span id="roomMetaBadge" class="meta-pill hidden"></span>
+          </div>
+          <p id="heroSub" class="hero-sub hidden"></p>
+        </div>
+      </div>
+
+      <div class="topbar-center">
+        <nav id="phaseTrack" class="phase-track hidden" aria-label="阶段进度"></nav>
+        <div id="modeBadge" class="mode-badge hidden"></div>
+      </div>
+
+      <div class="topbar-right">
+        <div id="timerBox" class="timer-box hidden" role="timer" aria-live="polite">
+          <div class="timer-value-row">
+            <span id="timerLabel" class="timer-label">剩余时间</span>
+            <span id="timerText" class="timer-text">--</span>
+          </div>
+          <div class="timer-track" aria-hidden="true">
+            <div id="timerFill" class="timer-fill"></div>
+          </div>
+        </div>
+        <div id="topActions" class="top-actions"></div>
+      </div>
+    </header>
+
+    <!-- Network / Status Banner -->
+    <div id="statusBanner" class="status-banner hidden" role="status" aria-live="polite"></div>
+
+    <!-- Main Stage -->
+    <main id="stage" class="stage" aria-live="polite"></main>
+  </div>
+
+  <script type="module" src="/host/app.js"></script>
+</body>
+</html>

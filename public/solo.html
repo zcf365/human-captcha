@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN" data-page="solo">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%23090e16%27/%3E%3Ctext x=%2732%27 y=%2744%27 font-size=%2736%27 text-anchor=%27middle%27 fill=%27%23e9ff32%27%3E%C2%A6%3C/text%3E%3C/svg%3E" />
+  <title>单人自证考场 & 6 关挑战 · 人类验证码 Human CAPTCHA</title>
+  <link rel="stylesheet" href="/shared/tokens.css" />
+  <link rel="stylesheet" href="/arena.css" />
+</head>
+<body>
+  <header class="solo-sticky-bar">
+    <a class="back" href="/">← 首页</a>
+    <span class="solo-bar-title">单人模式</span>
+    <div class="solo-bar-right">
+      <span id="soloAiBadge" class="solo-tag">本地题库</span>
+      <button id="sfxBtn" class="solo-chip-btn" type="button">音效：开</button>
+    </div>
+  </header>
+
+  <main class="solo">
+    <nav class="solo-mode-tabs" aria-label="切换单人玩法">
+      <button id="tabExaminer" class="mode-tab is-active" type="button" data-action="tab-examiner">自证考场</button>
+      <button id="tabLevels" class="mode-tab" type="button" data-action="tab-levels">6 关挑战</button>
+    </nav>
+
+    <!-- Mode 1: Live DeepSeek Human Verification Examiner -->
+    <section id="examinerView" class="examiner-view"></section>
+
+    <!-- Mode 2: Classic 6 Handcrafted Levels -->
+    <section id="levelsView" class="levels-view hidden">
+      <span id="stageTag" class="solo-tag hidden">单人挑战</span>
+      <nav id="levelNav" class="level-nav" aria-label="切换体验关卡"></nav>
+      <section class="solo-prompt-box">
+        <div id="modeNotice" class="mode-notice hidden"></div>
+        <h1 id="q"></h1>
+        <p id="hint"></p>
+      </section>
+      <div id="twistResult" class="twist-result hidden"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <nav id="soloDock" class="solo-dock hidden">
+      <div class="solo-dock-inner">
+        <div id="feedback" class="solo-feedback" aria-live="polite"></div>
+        <button id="go" class="solo-go" type="button"></button>
+      </div>
+    </nav>
+  </main>
+  <script type="module" src="/solo.js"></script>
+</body>
+</html>

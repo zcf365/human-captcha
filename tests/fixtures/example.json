@@ -1,0 +1,329 @@
+{
+  "description": "仅用于本地测试。ballots 是私有测试输入，其他键为各时刻对应客户端收到的独立视图。禁止将整个文件提供给客户端。",
+  "ballots": [
+    {
+      "seat": "A",
+      "guess": {
+        "target": "B",
+        "reason": "fake"
+      },
+      "targets": [
+        "E",
+        "F"
+      ]
+    },
+    {
+      "seat": "C",
+      "guess": {
+        "target": "E",
+        "reason": "neat"
+      },
+      "targets": [
+        "B",
+        "F"
+      ]
+    },
+    {
+      "seat": "D",
+      "guess": {
+        "target": "E",
+        "reason": "gut"
+      },
+      "targets": [
+        "B",
+        "E"
+      ]
+    },
+    {
+      "seat": "E",
+      "guess": {
+        "target": "F",
+        "reason": "joke"
+      },
+      "targets": [
+        "B",
+        "F"
+      ]
+    }
+  ],
+  "hostGuess": {
+    "code": "042517",
+    "joinUrl": "http://192.168.1.8:3000/play?code=042517",
+    "game": 1,
+    "rev": 7,
+    "pace": "stage",
+    "phase": "GUESS",
+    "nowMs": 1800000020000,
+    "deadlineMs": 1800000035000,
+    "joined": 4,
+    "mode": "preset",
+    "question": "上课偷偷吃东西，最怕出现什么声音？",
+    "followUp": null,
+    "cards": [
+      {
+        "seat": "A",
+        "text": "就怕班里突然没人翻书"
+      },
+      {
+        "seat": "B",
+        "text": "老师说，最后一排那位也分享一下。"
+      },
+      {
+        "seat": "C",
+        "text": "我同桌突然来一句给我也整点"
+      },
+      {
+        "seat": "D",
+        "text": "前排回头问谁在吃海苔"
+      },
+      {
+        "seat": "E",
+        "text": "我以为包装袋已经撕开了，结果还有一层。"
+      },
+      {
+        "seat": "F",
+        "text": "吸管在空盒里那下，响得像装修"
+      }
+    ],
+    "result": null
+  },
+  "hostVote": {
+    "code": "042517",
+    "joinUrl": "http://192.168.1.8:3000/play?code=042517",
+    "game": 1,
+    "rev": 9,
+    "pace": "stage",
+    "phase": "VOTE",
+    "nowMs": 1800000050000,
+    "deadlineMs": 1800000070000,
+    "joined": 4,
+    "mode": "preset",
+    "question": "上课偷偷吃东西，最怕出现什么声音？",
+    "followUp": "那一刻，你手里剩下的东西最后去哪儿了？",
+    "cards": [
+      {
+        "seat": "A",
+        "text": "就怕班里突然没人翻书",
+        "detail": "面包塞回袖子里了"
+      },
+      {
+        "seat": "B",
+        "text": "老师说，最后一排那位也分享一下。",
+        "detail": "攥手里。下课才发现巧克力化了。"
+      },
+      {
+        "seat": "C",
+        "text": "我同桌突然来一句给我也整点",
+        "detail": "分了半根火腿肠给他"
+      },
+      {
+        "seat": "D",
+        "text": "前排回头问谁在吃海苔",
+        "detail": "本子里夹着，油透了三页"
+      },
+      {
+        "seat": "E",
+        "text": "我以为包装袋已经撕开了，结果还有一层。",
+        "detail": "和我一起上完了高数。"
+      },
+      {
+        "seat": "F",
+        "text": "吸管在空盒里那下，响得像装修",
+        "detail": "塞同桌桌洞了，他还没发现"
+      }
+    ],
+    "result": null
+  },
+  "playerAVote": {
+    "code": "042517",
+    "joinUrl": "http://192.168.1.8:3000/play?code=042517",
+    "game": 1,
+    "rev": 9,
+    "pace": "stage",
+    "phase": "VOTE",
+    "nowMs": 1800000050000,
+    "deadlineMs": 1800000070000,
+    "joined": 4,
+    "mode": "preset",
+    "question": "上课偷偷吃东西，最怕出现什么声音？",
+    "followUp": "那一刻，你手里剩下的东西最后去哪儿了？",
+    "cards": [
+      {
+        "seat": "A",
+        "text": "就怕班里突然没人翻书",
+        "detail": "面包塞回袖子里了"
+      },
+      {
+        "seat": "B",
+        "text": "老师说，最后一排那位也分享一下。",
+        "detail": "攥手里。下课才发现巧克力化了。"
+      },
+      {
+        "seat": "C",
+        "text": "我同桌突然来一句给我也整点",
+        "detail": "分了半根火腿肠给他"
+      },
+      {
+        "seat": "D",
+        "text": "前排回头问谁在吃海苔",
+        "detail": "本子里夹着，油透了三页"
+      },
+      {
+        "seat": "E",
+        "text": "我以为包装袋已经撕开了，结果还有一层。",
+        "detail": "和我一起上完了高数。"
+      },
+      {
+        "seat": "F",
+        "text": "吸管在空盒里那下，响得像装修",
+        "detail": "塞同桌桌洞了，他还没发现"
+      }
+    ],
+    "result": null,
+    "me": {
+      "seat": "A",
+      "submitted": true,
+      "text": "就怕班里突然没人翻书",
+      "detail": "面包塞回袖子里了",
+      "guess": {
+        "target": "B",
+        "reason": "fake"
+      },
+      "targets": [
+        "E",
+        "F"
+      ],
+      "hits": null
+    }
+  },
+  "hostReveal": {
+    "code": "042517",
+    "joinUrl": "http://192.168.1.8:3000/play?code=042517",
+    "game": 1,
+    "rev": 10,
+    "pace": "stage",
+    "phase": "REVEAL",
+    "nowMs": 1800000070000,
+    "deadlineMs": null,
+    "joined": 4,
+    "mode": "preset",
+    "question": "上课偷偷吃东西，最怕出现什么声音？",
+    "followUp": "那一刻，你手里剩下的东西最后去哪儿了？",
+    "cards": [
+      {
+        "seat": "A",
+        "text": "就怕班里突然没人翻书",
+        "detail": "面包塞回袖子里了"
+      },
+      {
+        "seat": "B",
+        "text": "老师说，最后一排那位也分享一下。",
+        "detail": "攥手里。下课才发现巧克力化了。"
+      },
+      {
+        "seat": "C",
+        "text": "我同桌突然来一句给我也整点",
+        "detail": "分了半根火腿肠给他"
+      },
+      {
+        "seat": "D",
+        "text": "前排回头问谁在吃海苔",
+        "detail": "本子里夹着，油透了三页"
+      },
+      {
+        "seat": "E",
+        "text": "我以为包装袋已经撕开了，结果还有一层。",
+        "detail": "和我一起上完了高数。"
+      },
+      {
+        "seat": "F",
+        "text": "吸管在空盒里那下，响得像装修",
+        "detail": "塞同桌桌洞了，他还没发现"
+      }
+    ],
+    "result": {
+      "seats": [
+        {
+          "seat": "A",
+          "role": "human",
+          "votes": 0,
+          "reasons": {
+            "neat": 0,
+            "fake": 0,
+            "joke": 0,
+            "gut": 0
+          }
+        },
+        {
+          "seat": "B",
+          "role": "bot",
+          "votes": 3,
+          "reasons": {
+            "neat": 0,
+            "fake": 1,
+            "joke": 0,
+            "gut": 0
+          }
+        },
+        {
+          "seat": "C",
+          "role": "human",
+          "votes": 0,
+          "reasons": {
+            "neat": 0,
+            "fake": 0,
+            "joke": 0,
+            "gut": 0
+          }
+        },
+        {
+          "seat": "D",
+          "role": "human",
+          "votes": 0,
+          "reasons": {
+            "neat": 0,
+            "fake": 0,
+            "joke": 0,
+            "gut": 0
+          }
+        },
+        {
+          "seat": "E",
+          "role": "human",
+          "votes": 2,
+          "reasons": {
+            "neat": 1,
+            "fake": 0,
+            "joke": 0,
+            "gut": 1
+          }
+        },
+        {
+          "seat": "F",
+          "role": "bot",
+          "votes": 3,
+          "reasons": {
+            "neat": 0,
+            "fake": 0,
+            "joke": 1,
+            "gut": 0
+          }
+        }
+      ],
+      "validVotes": 4,
+      "hits": 6,
+      "rate": 75,
+      "paired": 4,
+      "changed": 2,
+      "framed": [
+        "E"
+      ],
+      "hidden": [
+        "B",
+        "F"
+      ],
+      "allCaught": false,
+      "source": "preset"
+    }
+  }
+}
